@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+  <title>App Store</title>
+  <meta name="description" content="Pide, recibe y paga el día de pago">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%232563eb'/><path d='M9 13h14l-1 10H10zM12.5 13a3.5 3.5 0 0 1 7 0' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="styles.css?v=39">
+  <script>try { const t = localStorage.getItem('tiendas-tema'); if (t === 'claro' || t === 'oscuro') document.documentElement.dataset.tema = t; } catch {}</script>
+</head>
+<body>
+  <header>
+    <h1 id="titulo">App Store</h1>
+    <div id="cuenta"></div>
+  </header>
+  <div id="barra" hidden></div>
+  <nav id="nav" aria-label="Secciones"></nav>
+  <main id="app"><p class="vacio">Cargando…</p></main>
+  <footer id="pie" hidden></footer>
+  <dialog id="carrito" aria-labelledby="carrito-titulo"></dialog>
+  <dialog id="dialogo" aria-labelledby="dialogo-titulo"></dialog>
+  <div id="aviso" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js?v=39"></script>
+</body>
+</html>
